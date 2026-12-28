@@ -1,27 +1,28 @@
-# 👋 Hi, I'm EJ
+# Hi, I'm EJ 👋
 
 **📍 Pittsburgh | 🤖 Context Window Maximalist | 🛠️ Ship-First Engineer**
 
-<img src="https://camo.githubusercontent.com/cf341d06bdaf80e94db7fd2ffe98991c741016dd2bdcb2485dff34ae8fb52692/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d52656163742d3035313232413f7374796c653d666c6174266c6f676f3d5265616374" /> <img src="https://camo.githubusercontent.com/bea9f7f9bb8bd1460b2341e8ef2f6ad9c89719e22a94f9e7f290d5fae275d7be/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d547970655363726970742d3331373843363f7374796c653d666c61742d737175617265266c6f676f3d74797065736372697074266c6f676f436f6c6f723d7768697465"/> <img src="https://camo.githubusercontent.com/4f9db4dfc0075cf14a709e4c31290074bba05ec044aa6a19cf17deef09ed49df/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d4a6176615363726970742d4637444631453f7374796c653d666c61742d737175617265266c6f676f3d6a617661736372697074266c6f676f436f6c6f723d626c61636b" /> <img src="https://camo.githubusercontent.com/dab457e8c667ddefa465d1a913fad569a91c3874950ddd89970156208ba2dd5b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d626c61636b3f7374796c653d666c6174266c6f676f3d507974686f6e"/> <img src="https://camo.githubusercontent.com/3f0f6fcec46b6171f6ce76f6a0c2ed32023d977f4ca8d888c66868b6b817ddf1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d4e6f64652e6a732d3333393933333f7374796c653d666c61742d737175617265266c6f676f3d6e6f64652e6a73266c6f676f436f6c6f723d7768697465" /> <img src="https://camo.githubusercontent.com/f79712e66929822727fdb723307f5de882e60402d8fd7cb73ef73007d132c41a/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d436f6465782d3132313231323f7374796c653d666c61742d737175617265266c6f676f3d6f70656e6169266c6f676f436f6c6f723d7768697465" /> <img src="https://camo.githubusercontent.com/1d5fbf71150d809ed14251f1f14847ecbbe4ad6d8df4ce072df87bbdc06d81d0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d436c617564652d3030303030303f7374796c653d666c61742d737175617265266c6f676f3d616e7468726f706963266c6f676f436f6c6f723d7768697465" /> <img src="https://camo.githubusercontent.com/bc3dd772134190888b0c77a3a682c00ecefc219ff24c28705036f4866021f7be/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d434c492d3030303030303f7374796c653d666c61742d737175617265266c6f676f3d676e752d62617368266c6f676f436f6c6f723d7768697465" /> <img src="https://camo.githubusercontent.com/ff815b7809ed059b2de82a4eb693e5a507ae0dcf2243dc8cbe0fe301f44d8829/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d6d61634f532d3030303030303f7374796c653d666c61742d737175617265266c6f676f3d6170706c65266c6f676f436f6c6f723d7768697465" /> <img src="https://camo.githubusercontent.com/82f93ee817f2021487957c56c6c94cc936e440a72d8d8c0c7b30515f17229dab/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d53776966742d4641373334333f7374796c653d666c61742d737175617265266c6f676f3d7377696674266c6f676f436f6c6f723d7768697465" />
+<img src="https://img.shields.io/badge/-TypeScript-blue?style=flat-square&logo=Typescript&logoColor=white" /> <img src="https://img.shields.io/badge/-JavaScript-yellow?style=flat-square&logo=Javascript&logoColor=white" /> <img src="https://img.shields.io/badge/-Python-blue?style=flat-square&logo=Python&logoColor=white" /> <img src="https://img.shields.io/badge/-PHP-purple?style=flat-square&logo=PHP&logoColor=white" /> <img src="https://img.shields.io/badge/-Node.js-green?style=flat-square&logo=Node.js&logoColor=white" /> <img src="https://img.shields.io/badge/-Swift-orange?style=flat-square&logo=Swift&logoColor=white" /> <img src="https://img.shields.io/badge/-Codex-black?style=flat-square&logo=Codex&logoColor=white" /> <img src="https://img.shields.io/badge/-Claude-orange?style=flat-square&logo=Claude&logoColor=white" /> <img src="https://img.shields.io/badge/-MacOS-black?style=flat-square&logo=Apple&logoColor=white" /> <img src="https://img.shields.io/badge/-Omarchy-green?style=flat-square&logo=Omarchy&logoColor=white" />
 
 ```javascript
 let coxej = {
-    askMeAbout: ["LLMs", "Codex", "Azure", "Frontend", "Backend", "Sports", "Outdoors"],
+    askMeAbout: ["LLMs", "Agents", "Apps", "Sports", "Outdoors"],
     technologies: {
         code: {
-            ["JavaScript", "TypeScript", "Python", "PHP"]
+            ["JavaScript", "TypeScript", "Python", "PHP", "Swift"]
         },
         frameworks: {
             ["React", "FastAPI", "Quart", "Flask"]
         },
         databases: ["MSSQL", "MySQL", "PostgreSQL", "NoSQL"],
         cloud: ["Azure", "AWS"],
-        ai: ["Codex", "GitHub Copilot", "Claude Code"]
+        ai: ["Codex", "Claude Code", "GitHub Copilot"]
     },
     currentFocus: "Maximizing productivity by bringing AI to end users",
     university: ["University of Pittsburgh", "Computer Science", "2020"]
 };
 ```
 
-#### 📫 ___Feel free to reach out:___
+## Connect
 [![Linkedin Badge](https://img.shields.io/badge/-EJ%20Cox-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/edward-cox-1b7336150/)](https://www.linkedin.com/in/edward-cox-1b7336150/)
+[![X Badge](https://img.shields.io/badge/-ejcox__-black?style=flat-square&logo=X&logoColor=white&link=https://x.com/ejcox_/)](https://x.com/ejcox_/)
